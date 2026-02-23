@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# 模型与数据（体积大，不推送）
+models/
+data/
+logs/
+Twibot-20/
+
+# 环境与 IDE
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+*.swp
+.DS_Store
